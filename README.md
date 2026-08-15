@@ -1,3 +1,5 @@
+
+
 # 4:6 Coffee Brew Timer ☕
 
 Compose Multiplatform app implementing Tetsu Kasuya's 4:6 coffee brewing method — a step-by-step
@@ -5,7 +7,7 @@ pour-over timer. Set weight, ratio, and taste balance (Body/Sweet/Acidity, Basic
 follow a generated pour schedule with a countdown timer. Past brews are saved locally and charted in
 a history screen.
 
-respect to Tetsu Kasuya
+credit to Tetsu Kasuya
 
 <a href="https://play.google.com/store/apps/details?id=com.yopachara.fourtosixmethod">
   <img src="https://github.com/pioug/google-play-badges/blob/main/svg/en.svg" alt="4:6 Coffee Brew Timer" title="4:6 Coffee Brew Timer" width="auto" height="50">
@@ -74,7 +76,7 @@ Every module except `app` is Kotlin Multiplatform (`commonMain` / `androidMain` 
 
 ```
 ./gradlew :app:assembleDemoDebug   # Android APK (demo flavor)
-./gradlew testAndroidHostTest      # shared unit tests
+./gradlew testAndroidHostTest      # run common tests across all KMP modules
 ```
 
 Note that `./gradlew test` only covers `:app` — the multiplatform modules' tests run under
@@ -90,7 +92,7 @@ of the shared framework is wired in as a build phase.
     <td><img width="260px" alt="Screenshot_20260721_094914" src="https://github.com/user-attachments/assets/456fa2e7-efdf-4006-b423-53cb29ff0bac" /></td>
     <td><img width="260px" alt="Screenshot_20260721_094924" src="https://github.com/user-attachments/assets/f88125a2-65a8-4fdc-a8a8-e5df1d46cb6b" /></td>
     <td><img width="260px" alt="Screenshot_20260721_094931" src="https://github.com/user-attachments/assets/f23125ea-3fe1-42d7-a424-836adac0af6c" /></td>
-    <td><img width="260px" alt="Screenshot_20260721_094942" src="https://github.com/user-attachments/assets/5512e92e-0972-403c-8506-3aaea4fcada6" /></td>
+    <td><img width="260px" alt="Screenshot_20260721_094942" src="https://github.com/user-attachments/assets/5512e92e-0972-403c-8506-3aaea4fc4a46" /></td>
   </tr>
 
 </table>
